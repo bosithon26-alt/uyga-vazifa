@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+header {
+    width: 1, 140px;
+    height: 90px;
+    background-color: black;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+}
+
+select{
+    font-family: inter;
+    background-color: #000;
+    color: white;
+    border: none;
+}
+.right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1000px;
+
+}
+
+
+.btn {
+    background-color: #F1A900;
+    font-family: inter;
+    width: 200px;
+    height: 90px;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+border: none;
+}
+
+.tekst{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+}
+.info {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 44px;
+    background-color: #222222;
+    color: white;
+
+}
+
+button {
+    width: 122px;
+    height: 32px;
+    top: 26px;
+    left: 1240px;
+}
+
+
+.left {
+    width: 235px;
+    height: 73px;
+    top: 475px;
+    left: 453px;
+    background-color: #F1A900;
+}
+
+
+.left {
+    font-family: inter;
+    margin-top: 340px;
+    border: none;
+}
+
+
+.left2 {
+    margin: auto;
+    width: 235px;
+    height: 73px;
+    background-color: black;
+    color: #fff;
+    font-family: inter;
+
+}
+
+
+.box1 {
+    background-image: url(./pubg.png);
+    height: 730px;
+    text-align: center;
+
+}
+
+.text {
+    color: #fff;
+    font-family: inter;
+    width: 966px;
+    height: 200px;
+    background-color: #F1A90054;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 260px;
+    border-radius: 10px;
+}
+
+
+footer {
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1200px;
+}
+
+.logo2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
